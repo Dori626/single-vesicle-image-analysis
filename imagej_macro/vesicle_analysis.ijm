@@ -1,0 +1,10 @@
+run("Duplicate...", "duplicate");
+setOption("ScaleConversions", true);
+run("8-bit");
+setAutoThreshold("Default dark");
+//run("Threshold...");
+setThreshold(50, 255, "raw");
+setOption("BlackBackground", true);
+run("Convert to Mask", "background=Dark calculate black");
+run("Set Measurements...", "area mean min integrated display redirect=tif_images.tif decimal=9");
+run("Analyze Particles...", "size=3-20 display exclude include summarize overlay add stack");

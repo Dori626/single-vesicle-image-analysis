@@ -1,0 +1,16 @@
+# Single-vesicle image analysis code
+
+This repository contains Python scripts and an ImageJ macro used for particle-resolved fluorescence quantification from total internal reflection fluorescence (TIRF) microscopy images.
+
+The analysis workflow is designed to decouple object segmentation from intensity measurement, enabling unbiased quantification of fluorescence signals at the level of individual vesicles.
+
+## Contents
+
+- Python scripts for image preprocessing, normalization, and TIFF export
+- ImageJ macro for vesicle identification and fluorescence quantification
+
+## Usage notes
+
+Raw imaging data are not included in this repository. Example file paths are provided in the scripts for illustrative purposes only and should be replaced with user-specific image directories.
+
+The code is provided to support reproducibility of the image analysis workflow described in the associated manuscript.
